@@ -1,0 +1,6 @@
+{
+  "name": "Bitely",
+  "description": "A minimalist, ad-free web music player inspired by Liner featuring word-synced lyrics, a 10-band equalizer, listening rooms, local audio playback, and playlist import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
